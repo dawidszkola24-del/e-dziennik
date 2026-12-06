@@ -14,3 +14,7 @@
 
 .deadline501{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
 #toasts51{position:fixed;top:72px;right:12px;width:min(390px,calc(100vw - 24px));z-index:9999;display:grid;gap:8px}.toast51{display:flex;align-items:start;background:#fff;color:#203040;border:1px solid #ccd7df;border-left:5px solid #829b18;border-radius:8px;box-shadow:0 4px 18px #0003;padding:8px;gap:6px}.toast51 button{background:transparent;color:inherit;border:0;padding:8px;cursor:pointer}.toastBody51{text-align:left;flex:1;overflow-wrap:anywhere}.notification51{display:block;width:100%;text-align:left;margin:6px 0;background:#f0f4f7;color:#203040;border:1px solid #d5dfe6;white-space:normal;overflow-wrap:anywhere}.notification51 small{display:block;margin-top:5px}.unread51{border-left:4px solid #829b18;font-weight:bold}.dark .toast51,.dark .notification51{background:#263545;color:#fff}#sound51{width:auto}
+
+.yes52{color:#16803c;font-weight:bold}.no52{color:#b42318;font-weight:bold}.body52{white-space:pre-wrap;overflow-wrap:anywhere}
+
+.picker53 details,#bankBody53 details{padding:10px;border:1px solid #a4b56b;border-radius:6px;margin:8px 0}.picker53 summary,#bankBody53 summary{cursor:pointer;font-weight:600}.picker53 button{display:block;width:100%;text-align:left;margin:5px 0}.picker53{margin-bottom:12px}
