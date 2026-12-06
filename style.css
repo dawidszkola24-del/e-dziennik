@@ -18,3 +18,5 @@
 .yes52{color:#16803c;font-weight:bold}.no52{color:#b42318;font-weight:bold}.body52{white-space:pre-wrap;overflow-wrap:anywhere}
 
 .picker53 details,#bankBody53 details{padding:10px;border:1px solid #a4b56b;border-radius:6px;margin:8px 0}.picker53 summary,#bankBody53 summary{cursor:pointer;font-weight:600}.picker53 button{display:block;width:100%;text-align:left;margin:5px 0}.picker53{margin-bottom:12px}
+
+.chip.semester_avg{background:#ede9fe;color:#6b21a8;border-color:#c4b5fd}.chip.annual_avg{background:#fce7f3;color:#9d174d;border-color:#f9a8d4}
